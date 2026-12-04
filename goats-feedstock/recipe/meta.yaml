@@ -1,5 +1,5 @@
 {% set name = "goats" %}
-{% set version = "26.11.0" %}
+{% set version = "26.12.0" %}
 {% set python_min = "3.12" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/gemini-hlsw/goats/archive/{{ version }}.tar.gz
-  sha256: a286f9046166f9f35f6c18752e2b2cc2704823a06806d0c6d4a0ba0eb3bbbfed
+  sha256: b8bec1b7360ae052a4b7c65d3bc1db1846c2104cff402b9f11fe8a5018325bfa
 
 build:
   entry_points:
@@ -46,12 +46,13 @@ requirements:
     - daphne >=4.2.0,<5
     - watchdog >=6.0.0,<7
     - redis-py >=6.2.0,<7
-    - gpp-client ==26.10.6
+    - gpp-client ==26.12.0
     - jdaviz ==5.0.2
     - tom-tns >=0.3.4
     - copier >=9.14.1
     - typer >=0.19.2
     - whitenoise >=6.6.0,<7
+    - httpx >=0.28.1
 test:
   files:
     - pip_check.py
